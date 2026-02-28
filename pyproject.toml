@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roundamix"
+version = "0.1.0"
+description = "Roundabout-network stochastic stream shuffler"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Roundamix Contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.8", "pillow>=10.0"]
+benchmark = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+roundamix = "roundamix.cli:main"
+roundamix-benchmark = "roundamix.benchmark:main"
+
+[tool.setuptools]
+packages = ["roundamix"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
