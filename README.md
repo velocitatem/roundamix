@@ -19,10 +19,32 @@ Our optimized roundabout shuffler is now close to standard random shuffling qual
 
 In short: this is not just a metaphor. It delivers near Fisher-Yates quality while staying interpretable, tunable, and simulation-friendly.
 
-### Package Usage
+### Install
+
+Install from PyPI:
 
 ```bash
+pip install roundamix
+```
+
+Optional extras:
+
+```bash
+pip install "roundamix[viz]"        # animation support
+pip install "roundamix[benchmark]"  # numpy/scipy/matplotlib benchmark stack
+```
+
+Install from source (editable, for development):
+
+```bash
+git clone https://github.com/velocitatem/roundamix.git
+cd roundamix
 pip install -e .
+```
+
+### Usage
+
+```bash
 roundamix --profile optimized --size 14 --seed 42
 roundamix-benchmark --size 14 --trials 300
 ```
