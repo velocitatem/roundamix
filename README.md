@@ -18,3 +18,18 @@ Our optimized roundabout shuffler is now close to standard random shuffling qual
 - **Total variation distance:** `0.0835` (optimized) vs `0.0824` (Fisher-Yates).
 
 In short: this is not just a metaphor. It delivers near Fisher-Yates quality while staying interpretable, tunable, and simulation-friendly.
+
+### Package Usage
+
+```bash
+pip install -e .
+roundamix --profile optimized --size 14 --seed 42
+roundamix-benchmark --size 14 --trials 300
+```
+
+You can also run without installing:
+
+```bash
+python -m roundamix --profile optimized --size 14 --seed 42
+python -m roundamix.benchmark --size 14 --trials 300
+```

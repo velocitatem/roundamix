@@ -22,3 +22,7 @@ roundamix-benchmark = "roundamix.benchmark:main"
 
 [tool.setuptools]
 packages = ["roundamix"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

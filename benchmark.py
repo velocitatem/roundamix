@@ -1,3 +1,4 @@
+from roundamix.benchmark import *
 from roundamix.benchmark import main
 
 
