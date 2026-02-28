@@ -8,8 +8,12 @@ version = "0.1.0"
 description = "Roundabout-network stochastic stream shuffler"
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{ name = "Roundamix Contributors" }]
+authors = [{ name = "Daniel Alves Rösel" }]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/velocitatem/roundamix"
+Repository = "https://github.com/velocitatem/roundamix"
 
 [project.optional-dependencies]
 viz = ["matplotlib>=3.8", "pillow>=10.0"]
